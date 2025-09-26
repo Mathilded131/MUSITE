@@ -1,0 +1,297 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    font-size: 80px;
+    text-align: center;
+    color: cornflowerblue;
+    background-color: #f7f6ea;
+}
+
+
+
+body{
+    width: 100%;
+    background-color: #f7f6ea;
+}
+
+
+h2{
+    background: #f7f6ea;
+    background-color: #f7f6ea;
+}
+
+h3{
+    font-family: fantasy;
+    color: cornflowerblue;
+}
+
+.marginentreh2etp{
+    background-color: #f7f6ea;
+    width : 100%;
+    height: 100px;
+}
+
+p{
+    background-color: #f7f6ea;
+    font-size: 20px;
+    color: darkblue;
+    
+}
+
+.margintitrecartes{
+    background-color: #f7f6ea;
+    width : 100%;
+    height: 50px;
+}
+
+.premligne{
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    height: 150px;
+    border: 3px (246, 249, 226);
+    background-color:#f7f6ea;
+}
+
+.rectanglesdoubles1{
+
+    background-color: #6204c0;
+    width: 20%;
+    height: 150px
+    
+}
+
+.acdc{
+    width: 100%;
+    height: min-content;
+    object-fit: cover;
+    
+}
+
+  
+
+.rectanglesdoubles3{
+
+    background-color: #6204c0;
+    width: 20%;
+    height: 150px
+}
+
+.muse{
+    width: 100%;
+    height: min-content;
+    object-fit: cover;
+    
+}
+
+.margin12{
+    background-color: #f7f6ea;
+    width: 100%;
+    height: 300px;
+}
+
+.marginentrespe{
+    background-color: #f7f6ea;
+    width: 100%;
+    height: 15px;
+}
+
+
+.marginversautrecollection{
+    background-color: #f7f6ea;
+    width: 100%;
+    height: 150px;
+}
+
+
+p{
+    background-color: #f7f6ea;
+}
+
+.margintitrecartes2{
+    background-color: #f7f6ea;
+    width : 100%;
+    height: 50px;
+}
+
+.troisligne{
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    height: 150px;
+    border: 3px (246, 249, 226);
+    background-color:#f7f6ea;
+}
+
+.rectanglesdoubles7{
+
+    background-color: #f56ed1;
+    width: 20%;
+    height: 150px
+}
+
+.conan{
+    width: 100%;
+    height: fit-content;
+    object-fit: cover;
+    overflow: hidden;
+}
+
+.rectanglesdoubles8{
+
+    background-color: #f56ed1;
+    width: 20%;
+    height: 150px
+}
+
+.damiano{
+    width: 100%;
+    height: fit-content;
+    object-fit: cover;
+    overflow: hidden;
+}
+
+.rectanglesdoubles9{
+
+    background-color: #f56ed1;
+    width: 20%;
+    height: 150px
+}
+
+.dua{
+    width: 100%;
+    height: fit-content;
+    object-fit: cover;
+    overflow: hidden;
+}
+
+.margin45{
+    background-color: #f7f6ea;
+    width: 100%;
+    height: 300px;
+}
+
+
+
+.marginentrespe2{
+    background-color: #f7f6ea;
+    width: 100%;
+    height: 15px;
+}
+
+
+.marginversautnewrecollection{
+    background-color: #f7f6ea;
+    width: 100%;
+    height: 150px;
+}
+
+
+
+p{
+    background-color: #f7f6ea;
+}
+
+.margintitrecartes3{
+    background-color: #f7f6ea;
+    width : 100%;
+    height: 50px;
+}
+
+.cinqligne{
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    height: 150px;
+    border: 3px (246, 249, 226);
+    background-color:#f7f6ea;
+}
+
+.rectanglesdoubles13{
+
+    background-color: #f5cf6e;
+    width: 20%;
+    height: 150px
+}
+
+.heather{
+    width: 100%;
+    height: fit-content;
+    object-fit: cover;
+    overflow: hidden;
+}
+
+.rectanglesdoubles14{
+
+    background-color: #f5cf6e;
+    width: 20%;
+    height: 150px
+}
+
+.epic{
+    width: 100%;
+    height: fit-content;
+    object-fit: cover;
+    overflow: hidden;
+}
+
+.rectanglesdoubles15{
+
+    background-color: #f5cf6e;
+    width: 20%;
+    height: 150px
+}
+
+
+.kpop{
+    width: 100%;
+    height: fit-content;
+    object-fit: cover;
+    overflow: hidden;
+}
+
+.margin1516{
+    background-color: #f7f6ea;
+    width: 100%;
+    height: 10px;
+}
+
+
+
+.marginentrespe2{
+    background-color: #f7f6ea;
+    width: 100%;
+    height: 15px;
+    
+}
+
+
+.marginversautnewrecollection2{
+    background-color: #f7f6ea;
+    width: 100%;
+    height: 500px;
+}
+
+
+.footerfin{
+    background-color:cornflowerblue;
+    width: auto;
+    height: 20px;
+}
+
+h6{
+    font-size: x-large;
+    color: darkblue;
+    text-align: center;
+    background-color: cornflowerblue;
+}
+
+.footerfinfin{
+     background-color:cornflowerblue;
+    width: auto;
+    height: 20px;
+}
